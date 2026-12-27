@@ -126,21 +126,3 @@ title: KAN Samples 免费 DnB 制作课程中文翻译
 4. [模板工程：如何搭建 DAW 模板](/docs/learning_and_progressing/music_composing/translation_of_ksdnb/08-workflow-daw-tips/04-daw-template-music-production/)
 5. [如何完成曲目：克服制作人瓶颈](/docs/learning_and_progressing/music_composing/translation_of_ksdnb/08-workflow-daw-tips/05-how-to-finish-music-tracks/)
 6. [大型 DAW 工程的 CPU 优化](/docs/learning_and_progressing/music_composing/translation_of_ksdnb/08-workflow-daw-tips/06-daw-cpu-optimisation-tips/)
-
-## 免费 DnB 制作课程常见问题（重复）
-
-### 这门课程真的免费吗？
-
-是的。每一课都完整发布在本网站上，无需账号、邮箱或购买即可阅读。KAN Samples 通过销售采样包盈利，而这门课程的存在，是为了让使用这些采样包的人能做出更好的结果。
-
-### 课程使用哪款 DAW？
-
-没有指定任何一款。技术先以信号流的方式解释，然后在 DAW 相关的地方给出 Ableton Live、FL Studio 和 Logic Pro 的具体步骤。如果你使用 Bitwig、Reaper 或 Studio One，这些设置也可以直接迁移。
-
-### 我必须按顺序学习这些模块吗？
-
-不必。模块按照一首曲子的制作流程排序，适合初学者。有经验的制作人更适合直接跳到最薄弱领域对应的模块，先读它的 hub 指南。
-
-### 这是 Drum and Bass 课程还是 Dubstep 课程？
-
-两者都是。大多数课程会并排讲解约 174 BPM 的 Drum and Bass 和 140 BPM 的 UK Dubstep，并指出两种曲风在哪些地方需要不同设置。
