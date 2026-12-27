@@ -5,7 +5,7 @@ weight: 21
 
 # 建议与修改
 
-这是作者会不时更新的一份关于本页面的建议和修改清单。如果你有任何建议或修改，请发邮件到 [dontplayrecords@gmail.com](mailto:dontplayrecords@gmail.com)，或者加入 [Discord](https://discord.com/invite/b8QaTuuHHb)。
+这是我会不时更新的一份关于本页面的建议和修改清单。如果你有任何建议或修改，请发邮件到 [dontplayrecords@gmail.com](mailto:dontplayrecords@gmail.com)，或者加入 [Discord](https://discord.com/invite/b8QaTuuHHb)。
 
 **基础：**
 
@@ -33,7 +33,7 @@ weight: 21
 
 - 混音——录鼓本身就是在你碰到麦克风之前的一次混音。过去制作人通道很少、没有效果器，所以平衡就是一切
 
-就像作者网站上的一切一样，这是一份持续进行中的工作。如果你有任何问题，或者认为作者应该覆盖某些主题，请随时发邮件到 [dontplayrecords@gmail.com](mailto:dontplayrecords@gmail.com)，或者加入 [Discord](https://discord.com/invite/b8QaTuuHHb)，在 the-wolfpack 频道问作者——作者每天都会去那里看看。
+就像我网站上的一切一样，这是一份持续进行中的工作。如果你有任何问题，或者认为我应该覆盖某些主题，请随时发邮件到 [dontplayrecords@gmail.com](mailto:dontplayrecords@gmail.com)，或者加入 [Discord](https://discord.com/invite/b8QaTuuHHb)，在 the-wolfpack 频道问我——我每天都会去那里看看。
 
 ## 通过邮件获取 Academy 新章节
 
